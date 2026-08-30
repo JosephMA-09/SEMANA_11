@@ -1,0 +1,16 @@
+[
+    {
+        "codigo": "004",
+        "nombre": "PAN",
+        "categoria": "PANADERIA",
+        "precio": 0.14,
+        "stock": 10
+    },
+    {
+        "codigo": "001",
+        "nombre": "COLA",
+        "categoria": "COCA COLA",
+        "precio": 10.0,
+        "stock": 100
+    }
+]
